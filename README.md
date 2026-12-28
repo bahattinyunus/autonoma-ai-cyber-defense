@@ -1,3 +1,6 @@
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ﻿# 🧠 Autonoma: Otonom Dijital İkiz ve Siber Savunma Sistemi
 
 ![Meta Header](assets/meta_engineering_banner_1765464785463.png)
